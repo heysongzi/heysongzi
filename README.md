@@ -1,24 +1,19 @@
-<h1 align="center">Piney.</h1>
-<p align="center"><strong>松子 · AI Research Student</strong></p>
-<p align="center">AI Agents &nbsp;·&nbsp; Backend Engineering &nbsp;·&nbsp; Applied Research</p><p align="center">
-  AI 方向硕士研究生，主要关注 AI Agent 的工程实践与后端开发。<br>
-  喜欢把一个想法真正做出来，也关注系统的可靠性、运行过程和结果验证。
-</p>
-<table>
-  <tr>
-    <td width="36%" valign="top">
-      <h3>Tech Stack</h3>
-      <p><strong>Languages</strong><br>Python · Go · Java</p>
-      <p><strong>AI / Agent</strong><br>LLM Applications · Tool Calling<br>RAG · Workflow · Evaluation</p>
-      <p><strong>Backend & Tools</strong><br>Git · Linux · Docker</p>
-      <p><strong>Currently Learning</strong><br>Kubernetes · Backend System Design</p>
-    </td>
-    <td width="64%" valign="top">
-      <h3>Selected Work</h3>
-      <p><strong>ForestPoint-Agent</strong><br>
-      ...</p>
-      <p><strong>Cloud Platform Backend</strong><br>
-      ...</p>
-    </td>
-  </tr>
-</table><p align="center"><sub>A Seed That Keeps Growing.</sub></p>
+# Piney.
+
+**松子** · AI 方向硕士研究生
+
+我做 AI Agent 和后端开发，关心一个任务怎么跑起来，以及跑出来的结果怎么核对。
+
+## 近期在做
+
+### ForestPoint-Agent · 硕士研究
+
+我在做一个用自然语言驱动森林点云处理的 Agent，比如让它调用工具提取样地里的单木树高。已经搭了一个能跑的原型，也在整理评测题目，检查它能不能选对工具、给出可核对的结果。
+
+### 企业 AI 平台 · 后端实习
+
+参与平台的角色管理和知识库同步开发，做过角色创建的权限判断，也做过目录同步上限的配置接入。
+
+---
+
+**常用技术**　Python · Java · Go · Docker · Linux · Git
