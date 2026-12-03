@@ -16,9 +16,9 @@
     <td width="64%" valign="top">
       <h3>Selected Work</h3>
       <p><strong>ForestPoint-Agent</strong><br>
-      面向森林点云分析的 Agent 项目：将自然语言任务转化为专业工具流程，围绕执行条件检查、流程组织和结果验收开展研究与实现。</p>
+      ...</p>
       <p><strong>Cloud Platform Backend</strong><br>
-      基于 Go 的云平台后端开发实践，涉及资源管理、审批与交付流程、异步任务等业务链路，关注服务的可靠执行与异常处理。</p>
+      ...</p>
     </td>
   </tr>
 </table><p align="center"><sub>A Seed That Keeps Growing.</sub></p>
